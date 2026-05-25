@@ -1,0 +1,110 @@
+{
+  "comedians": {
+    "24095052": {
+      "pageid": 24095052,
+      "ns": 0,
+      "title": "Vir Das",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Vir_Das_at_the_2024_Edinburgh_Festival_Fringe_%28cropped%29.jpg/500px-Vir_Das_at_the_2024_Edinburgh_Festival_Fringe_%28cropped%29.jpg",
+        "width": 500,
+        "height": 595
+      },
+      "pageimage": "Vir_Das_at_the_2024_Edinburgh_Festival_Fringe_(cropped).jpg"
+    },
+    "41246160": {
+      "pageid": 41246160,
+      "ns": 0,
+      "title": "Biswa Kalyan Rath",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Biswa_Kalyan_Rath_%28cropped%29.jpg/500px-Biswa_Kalyan_Rath_%28cropped%29.jpg",
+        "width": 500,
+        "height": 473
+      },
+      "pageimage": "Biswa_Kalyan_Rath_(cropped).jpg"
+    },
+    "50620040": {
+      "pageid": 50620040,
+      "ns": 0,
+      "title": "Zakir Khan (comedian)",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Zakir_khan_2.jpg/500px-Zakir_khan_2.jpg",
+        "width": 500,
+        "height": 615
+      },
+      "pageimage": "Zakir_khan_2.jpg"
+    },
+    "66540754": {
+      "pageid": 66540754,
+      "ns": 0,
+      "title": "Anubhav Singh Bassi",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Anubhav_Singh_Bassi_in_Surat_for_Bas_Kar_Bassi_%28cropped%29.jpg/500px-Anubhav_Singh_Bassi_in_Surat_for_Bas_Kar_Bassi_%28cropped%29.jpg",
+        "width": 500,
+        "height": 667
+      },
+      "pageimage": "Anubhav_Singh_Bassi_in_Surat_for_Bas_Kar_Bassi_(cropped).jpg"
+    },
+    "-1": {
+      "ns": 0,
+      "title": "Abhishek Upmanyu",
+      "missing": ""
+    }
+  },
+  "musicians": {
+    "222417": {
+      "pageid": 222417,
+      "ns": 0,
+      "title": "A. R. Rahman",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/AR_Rahman_At_The_%E2%80%98Marvel_Anthem%E2%80%99_Launch_%283x4_cropped%29.jpg/500px-AR_Rahman_At_The_%E2%80%98Marvel_Anthem%E2%80%99_Launch_%283x4_cropped%29.jpg",
+        "width": 500,
+        "height": 666
+      },
+      "pageimage": "AR_Rahman_At_The_‘Marvel_Anthem’_Launch_(3x4_cropped).jpg"
+    },
+    "1859663": {
+      "pageid": 1859663,
+      "ns": 0,
+      "title": "Indian Ocean (band)",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Indian_Ocean_band_performing_live.jpg/500px-Indian_Ocean_band_performing_live.jpg",
+        "width": 500,
+        "height": 333
+      },
+      "pageimage": "Indian_Ocean_band_performing_live.jpg"
+    },
+    "3034811": {
+      "pageid": 3034811,
+      "ns": 0,
+      "title": "Shankar Mahadevan",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Shankar_Mahadevan_01_%28cropped%29.jpg",
+        "width": 318,
+        "height": 384
+      },
+      "pageimage": "Shankar_Mahadevan_01_(cropped).jpg"
+    },
+    "4705281": {
+      "pageid": 4705281,
+      "ns": 0,
+      "title": "Sunidhi Chauhan",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Sunidhi_Chauhan_performing_in_Delhi.jpg/500px-Sunidhi_Chauhan_performing_in_Delhi.jpg",
+        "width": 500,
+        "height": 833
+      },
+      "pageimage": "Sunidhi_Chauhan_performing_in_Delhi.jpg"
+    },
+    "35119251": {
+      "pageid": 35119251,
+      "ns": 0,
+      "title": "Arijit Singh",
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Arijit_Singh_performance_at_Chandigarh_2025.jpg/500px-Arijit_Singh_performance_at_Chandigarh_2025.jpg",
+        "width": 500,
+        "height": 502
+      },
+      "pageimage": "Arijit_Singh_performance_at_Chandigarh_2025.jpg"
+    }
+  }
+}
